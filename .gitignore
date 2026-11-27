@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+!.env.example
+# dependencies and builds
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# the submission archive
+*.zip
